@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Figtree", sans-serif;
+}
+
+body {
+    background-color: #F4D04E;
+    display: flex;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.container-card {
+    display: flex;
+    width: 90%;
+    max-width: 384px;
+    padding: 24px;
+    gap: 24px;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-shrink: 0;
+    border-radius: 20px;
+    border: 1px solid #111;
+    background: #fff;
+    box-shadow: 8px 8px 0 0 #000;
+}
+
+.card-img img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    background: #F4D04E;
+}
+
+.text-blog {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: stretch;
+}
+
+.main_title {
+    width: fit-content;
+    padding: 4px 12px;
+    background: #F4D04E;
+    border-radius: 4px;
+    color: #111;
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 21px;
+}
+
+.date {
+    font-size: 14px;
+    font-style: normal;
+    font-weight: normal;
+    line-height: 21px;
+}
+
+.title {
+    align-self: stretch;
+    color: #111;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: 36px;
+}
+
+.title:hover {
+    cursor: pointer;
+    color: #F4D04E;
+}
+
+.content {
+    align-self: stretch;
+    color: #545454;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 24px;
+}
+
+.author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.author-photo {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+.author-name {
+    color: #111;
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 21px;
+}
+
+.frontend-mentor {
+    width: 100%;
+    text-align: center;
+}
+
+.attribution {
+    font-size: 12px;
+    color: #111;
+}
+
+/* Media queries */
+
+@media (max-width: 320px) {
+    .container-card {
+        max-width: 280px;
+        padding: 16px;
+        gap: 16px;
+    }
+
+    .text-blog {
+        gap: 10px;
+    }
+}
+
+@media (max-width: 375px) {
+    .container-card {
+        max-width: 327px;
+        padding: 20px;
+        gap: 20px;
+        box-shadow: 6px 6px 0 0 #000;
+    }
+
+    .main_title {
+        font-size: 12px;
+        line-height: 18px;
+    }
+
+    .date {
+        font-size: 12px;
+        line-height: 18px;
+    }
+
+    .title {
+        font-size: 20px;
+        line-height: 30px;
+    }
+
+    .content {
+        font-size: 14px;
+        line-height: 21px;
+    }
+
+    .author p {
+        font-size: 12px;
+        line-height: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .container-card {
+        width: 90%; 
+        box-shadow: 6px 6px 0 0 #000; 
+    }
+
+    .card-img img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .title {
+        font-size: 20px; 
+    }
+
+}
